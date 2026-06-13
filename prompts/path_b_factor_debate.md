@@ -21,7 +21,7 @@ theme: {theme}
 depth: {deep|batch}
 as_of: {date}
 
-# 8 因子 (从 auto-因子评估管线拉)
+# 8 因子 (从因子计算管线拉取)
 factors_8:
   momentum_12m: {value}  # 12 个月动量
   momentum_6m: {value}   # 6 个月动量
