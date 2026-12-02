@@ -1,3 +1,5 @@
+[![SkillHub](https://img.shields.io/badge/SkillHub-32%2B%20Downloads-orange?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/cn-parallel-analysis) [![TRACE](https://img.shields.io/badge/TRACE%20Score-4.3%20%2F%205.0-brightgreen?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/cn-parallel-analysis) — **[👉 在 SkillHub 一键安装本 Skill](https://skillhub.cn/skills/user_7e6ec712/cn-parallel-analysis)**
+
 # cn-parallel-analysis
 
 双路并行股票分析 skill — **方法论派 (serenity) + 因子派 (akshare) → LLM 辩论 → 对比决策卡**。
